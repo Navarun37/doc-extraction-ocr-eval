@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+venv/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (ไม่ commit)
+data/pre_image/
+data/pre_label/
+
+# Model weights
+*.bin
+*.safetensors
+
+# Outputs
+outputs/*.csv
+outputs/*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
